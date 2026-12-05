@@ -6,7 +6,7 @@
 I'm a Java Full Stack Developer and a fresher, actively looking for entry-level Software Developer opportunities. I enjoy building applications, solving problems, and learning new technologies.
 
 <p align="left">
-  <a href="mailto:sumanfly06@gmail.com">
+  <a href="mailto:sumanshekhar0603@gmail.com">
     <img src="https://skillicons.dev/icons?i=gmail" width="30" alt="Gmail"/>
   </a>&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/sumanshekhar42/">
