@@ -11,8 +11,8 @@
 - 💡 Passionate about building scalable, efficient, and user-friendly web applications.
 - ☕ Focused on Java, Spring Boot, REST APIs, and backend development.
 - 🌱 Currently exploring Advanced React, System Design, Cloud Computing, and Backend Architecture.
-- 🔨 Experienced in developing full-stack applications with modern frontend and backend technologies.
-- 🤝 Open to Internship and Entry-Level Software Development Engineer (SDE) opportunities.
+- 🔨 Interested in developing end-to-end applications using modern frontend and backend technologies.
+- 🤝 Open to Internships and Entry-Level Software Development Engineer (SDE) opportunities.
 - ♟️ Fun fact: I love chess, logical thinking, and solving challenging problems.
 
 ---
@@ -21,31 +21,34 @@
 
 ### 💻 Frontend Development
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,js,react,tailwind,materialui](https://skillicons.dev/icons?i=html,css,js,react,tailwind,materialui)" /> \</p>
+![HTML5](https://skillicons.dev/icons?i=html)&nbsp;&nbsp;&nbsp;
+![CSS3](https://skillicons.dev/icons?i=css)&nbsp;&nbsp;&nbsp;
+![JavaScript](https://skillicons.dev/icons?i=js)&nbsp;&nbsp;&nbsp;
+![React](https://skillicons.dev/icons?i=react)&nbsp;&nbsp;&nbsp;
+![Material UI](https://skillicons.dev/icons?i=materialui)
 
-HTML • CSS • JavaScript • React.js • Tailwind CSS • Material UI
 
 ### ☕ Backend Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=java,spring,nodejs,express](https://skillicons.dev/icons?i=java,spring,nodejs,express)" />
-\</p>
+![Java](https://skillicons.dev/icons?i=java)&nbsp;&nbsp;&nbsp;
+![Spring](https://skillicons.dev/icons?i=spring)
 
-Java • Spring Boot • Spring Data JPA • Hibernate • REST APIs
 
 ### 🗄️ Databases
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=postgres,mongodb,mysql](https://skillicons.dev/icons?i=postgres,mongodb,mysql)" />
-\</p>
+![PostgreSQL](https://skillicons.dev/icons?i=postgres)&nbsp;&nbsp;&nbsp;
+![MySQL](https://skillicons.dev/icons?i=mysql)&nbsp;&nbsp;&nbsp;
+![MongoDB](https://skillicons.dev/icons?i=mongodb)
 
-PostgreSQL • MySQL • MongoDB
 
 ### ⚙️ Tools & Technologies
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,postman,idea,vscode](https://skillicons.dev/icons?i=git,github,postman,idea,vscode)" /> \</p>
+![Git](https://skillicons.dev/icons?i=git)&nbsp;&nbsp;&nbsp;
+![GitHub](https://skillicons.dev/icons?i=github)&nbsp;&nbsp;&nbsp;
+![Postman](https://skillicons.dev/icons?i=postman)&nbsp;&nbsp;&nbsp;
+![IntelliJ IDEA](https://skillicons.dev/icons?i=idea)&nbsp;&nbsp;&nbsp;
+![VS Code](https://skillicons.dev/icons?i=vscode)
 
-Git • GitHub • Postman • IntelliJ IDEA • VS Code
 
 ### 🧠 Core Concepts
 
@@ -53,26 +56,26 @@ Git • GitHub • Postman • IntelliJ IDEA • VS Code
 - Data Structures & Algorithms
 - Database Management Systems (DBMS)
 - RESTful API Development
-- Java Persistence API (JPA)
+- Hibernate & JPA
 - Software Development Life Cycle (SDLC)
 
 ---
 
-## 🚀 Featured Projects
 
-- **E-Commerce Application:** Developing a full-stack e-commerce application using Spring Boot, Spring Data JPA, Hibernate, and PostgreSQL.
-- **QTrip:** A responsive travel booking web application built using JavaScript, HTML, CSS, Bootstrap, and REST APIs.
-- **BuildMate:** An AI-powered project-based learning platform integrating the Gemini API.
-
----
 
 ## 📫 Connect With Me
 
-- 📧 **Email:** [sumanfly06@gmail.com](mailto\:sumanfly06@gmail.com)
-- 🌐 **Portfolio:** [suman-s-spark.vercel.app](https://suman-s-spark.vercel.app/)
-- 💼 **LinkedIn:** [linkedin.com/in/sumanshekhar42](https://www.linkedin.com/in/sumanshekhar42/)
-- 💻 **GitHub:** [github.com/sekhar42](https://github.com/sekhar42)
-
----
-
-⭐ *Always curious. Always building. Always improving.*
+<p align="left">
+  <a href="mailto:sumanfly06@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+  </a>&nbsp;
+  <a href="https://www.linkedin.com/in/sumanshekhar42/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>&nbsp;
+  <a href="https://github.com/sekhar42">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>&nbsp;
+  <a href="https://suman-s-spark.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-6C63FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+  </a>
+</p>
