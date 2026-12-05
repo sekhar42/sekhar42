@@ -2,21 +2,6 @@
 
 ### 💻 Java Full Stack Developer | Spring Boot | React.js
 
-🚀 Building Scalable Applications | Always Learning & Growing
-
----
-
-## 🚀 About Me
-
-- 💡 Passionate about building scalable, efficient, and user-friendly web applications.
-- ☕ Focused on Java, Spring Boot, REST APIs, and backend development.
-- 🌱 Currently exploring Advanced React, System Design, Cloud Computing, and Backend Architecture.
-- 🔨 Interested in developing end-to-end applications using modern frontend and backend technologies.
-- 🤝 Open to Internships and Entry-Level Software Development Engineer (SDE) opportunities.
-- ♟️ Fun fact: I love chess, logical thinking, and solving challenging problems.
-
----
-
 ## 🛠️ Tech Stack
 
 ### 💻 Frontend Development
@@ -48,19 +33,6 @@
 ![Postman](https://skillicons.dev/icons?i=postman)&nbsp;&nbsp;&nbsp;
 ![IntelliJ IDEA](https://skillicons.dev/icons?i=idea)&nbsp;&nbsp;&nbsp;
 ![VS Code](https://skillicons.dev/icons?i=vscode)
-
-
-### 🧠 Core Concepts
-
-- Object-Oriented Programming (OOP)
-- Data Structures & Algorithms
-- Database Management Systems (DBMS)
-- RESTful API Development
-- Hibernate & JPA
-- Software Development Life Cycle (SDLC)
-
----
-
 
 
 ## 📫 Connect With Me
