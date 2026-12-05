@@ -15,9 +15,6 @@ I'm a Java Full Stack Developer and a fresher, actively looking for entry-level 
   <a href="https://github.com/sekhar42">
     <img src="https://skillicons.dev/icons?i=github" width="30" alt="GitHub"/>
   </a>&nbsp;&nbsp;
-  <a href="https://suman-s-spark.vercel.app/">
-    <img src="https://skillicons.dev/icons?i=vercel" width="30" alt="Portfolio"/>
-  </a>
 </p>
 
 ⭐ *Always curious. Always building. Always improving.*
